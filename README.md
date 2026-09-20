@@ -92,14 +92,6 @@ The main branch should contain stable code.
 
 ---
 
-## AI Development
-
-AI coding tools may be used for development.
-
-Project documentation is the source of truth. AI tools should review the relevant documentation before implementing major changes and should not change approved product decisions without team approval.
-
----
-
 ## Security
 
 Never commit:

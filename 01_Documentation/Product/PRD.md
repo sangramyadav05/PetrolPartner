@@ -1357,7 +1357,7 @@ Changes to major product requirements should be:
 4. Recorded in the Change Log.
 5. Reflected in implementation where applicable.
 
-The development team and AI development tools should use the approved documentation as the source of truth before implementing major features.
+The development team should use the approved documentation as the source of truth before implementing major features.
 
 ---
 
